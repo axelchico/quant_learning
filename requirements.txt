@@ -1,0 +1,30 @@
+# Core data & numerics
+numpy>=1.26
+pandas>=2.1
+scipy>=1.12
+
+# Financial data
+yfinance>=0.2.36
+pandas-datareader>=0.10  # FRED, Quandl, etc.
+
+# Statistics & econometrics
+statsmodels>=0.14        # ARIMA, GARCH, OLS, cointegration tests
+arch>=6.3                # ARCH/GARCH models (Kevin Sheppard, Oxford)
+scikit-learn>=1.4        # For any ML work; keep usage disciplined
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20             # Interactive charts
+
+# Backtesting
+vectorbt>=0.26           # Fast vectorized backtesting
+# backtrader              # Alternative; install separately if preferred
+
+# Notebooks
+jupyterlab>=4.1
+ipywidgets>=8.1
+
+# Utilities
+python-dotenv>=1.0       # For storing API keys safely in .env
+requests>=2.31
